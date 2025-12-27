@@ -1,0 +1,3149 @@
+[
+  {
+    "id": "tt0111161",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "rating": 9.3,
+    "votes": 3135677,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H22M"
+  },
+  {
+    "id": "tt0068646",
+    "title": "The Godfather",
+    "year": 1972,
+    "rating": 9.2,
+    "votes": 2188559,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H55M"
+  },
+  {
+    "id": "tt0468569",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "rating": 9.1,
+    "votes": 3111491,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H32M"
+  },
+  {
+    "id": "tt0071562",
+    "title": "The Godfather Part II",
+    "year": 1974,
+    "rating": 9.0,
+    "votes": 1471311,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT3H22M"
+  },
+  {
+    "id": "tt0050083",
+    "title": "12 Angry Men",
+    "year": 1957,
+    "rating": 9.0,
+    "votes": 964859,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT1H36M"
+  },
+  {
+    "id": "tt0167260",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "rating": 9.0,
+    "votes": 2129698,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "duration": "PT3H21M"
+  },
+  {
+    "id": "tt0108052",
+    "title": "Schindler&apos;s List",
+    "year": 1994,
+    "rating": 9.0,
+    "votes": 1564170,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT3H15M"
+  },
+  {
+    "id": "tt0120737",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "rating": 8.9,
+    "votes": 2167123,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "duration": "PT2H58M"
+  },
+  {
+    "id": "tt0110912",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "rating": 8.8,
+    "votes": 2396119,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H34M"
+  },
+  {
+    "id": "tt0060196",
+    "title": "Il buono, il brutto, il cattivo",
+    "year": 1967,
+    "rating": 8.8,
+    "votes": 879544,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Western"
+    ],
+    "duration": "PT2H58M"
+  },
+  {
+    "id": "tt0167261",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "rating": 8.8,
+    "votes": 1923390,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "duration": "PT2H59M"
+  },
+  {
+    "id": "tt0109830",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "rating": 8.8,
+    "votes": 2451305,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT2H22M"
+  },
+  {
+    "id": "tt0137523",
+    "title": "Fight Club",
+    "year": 1999,
+    "rating": 8.8,
+    "votes": 2550979,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H19M"
+  },
+  {
+    "id": "tt1375666",
+    "title": "Inception",
+    "year": 2010,
+    "rating": 8.8,
+    "votes": 2765354,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H28M"
+  },
+  {
+    "id": "tt0080684",
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "year": 1980,
+    "rating": 8.7,
+    "votes": 1482178,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "duration": "PT2H4M"
+  },
+  {
+    "id": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999,
+    "rating": 8.7,
+    "votes": 2212904,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H16M"
+  },
+  {
+    "id": "tt0099685",
+    "title": "GoodFellas",
+    "year": 1990,
+    "rating": 8.7,
+    "votes": 1367880,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H25M"
+  },
+  {
+    "id": "tt0816692",
+    "title": "Interstellar",
+    "year": 2014,
+    "rating": 8.7,
+    "votes": 2450022,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H49M"
+  },
+  {
+    "id": "tt0073486",
+    "title": "One Flew Over the Cuckoo&apos;s Nest",
+    "year": 1975,
+    "rating": 8.6,
+    "votes": 1144387,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H13M"
+  },
+  {
+    "id": "tt0114369",
+    "title": "Se7en",
+    "year": 1995,
+    "rating": 8.6,
+    "votes": 1981147,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H7M"
+  },
+  {
+    "id": "tt0038650",
+    "title": "It&apos;s a Wonderful Life",
+    "year": 1947,
+    "rating": 8.6,
+    "votes": 546930,
+    "genres": [
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0102926",
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "rating": 8.6,
+    "votes": 1689295,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror"
+    ],
+    "duration": "PT1H58M"
+  },
+  {
+    "id": "tt0047478",
+    "title": "Shichinin no samurai",
+    "year": 1956,
+    "rating": 8.6,
+    "votes": 397419,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "duration": "PT3H27M"
+  },
+  {
+    "id": "tt0120815",
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "rating": 8.6,
+    "votes": 1612470,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H49M"
+  },
+  {
+    "id": "tt0120689",
+    "title": "The Green Mile",
+    "year": 1999,
+    "rating": 8.6,
+    "votes": 1533636,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Fantasy"
+    ],
+    "duration": "PT3H9M"
+  },
+  {
+    "id": "tt0317248",
+    "title": "Cidade de Deus",
+    "year": 2004,
+    "rating": 8.6,
+    "votes": 859763,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0118799",
+    "title": "La vita è bella",
+    "year": 1997,
+    "rating": 8.6,
+    "votes": 801035,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT1H56M"
+  },
+  {
+    "id": "tt0103064",
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "rating": 8.6,
+    "votes": 1266365,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H17M"
+  },
+  {
+    "id": "tt0076759",
+    "title": "Star Wars",
+    "year": 1977,
+    "rating": 8.6,
+    "votes": 1548193,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "duration": "PT2H1M"
+  },
+  {
+    "id": "tt0088763",
+    "title": "Back to the Future",
+    "year": 1985,
+    "rating": 8.5,
+    "votes": 1425885,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "duration": "PT1H56M"
+  },
+  {
+    "id": "tt0245429",
+    "title": "Sen to Chihiro no kamikakushi",
+    "year": 2003,
+    "rating": 8.6,
+    "votes": 947080,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "duration": "PT2H4M"
+  },
+  {
+    "id": "tt0253474",
+    "title": "The Pianist",
+    "year": 2003,
+    "rating": 8.5,
+    "votes": 996830,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Music"
+    ],
+    "duration": "PT2H30M"
+  },
+  {
+    "id": "tt0172495",
+    "title": "Gladiator",
+    "year": 2000,
+    "rating": 8.5,
+    "votes": 1816734,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "duration": "PT2H35M"
+  },
+  {
+    "id": "tt6751668",
+    "title": "Gisaengchung",
+    "year": 2019,
+    "rating": 8.5,
+    "votes": 1126425,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H12M"
+  },
+  {
+    "id": "tt0054215",
+    "title": "Psycho",
+    "year": 1960,
+    "rating": 8.5,
+    "votes": 776030,
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "duration": "PT1H49M"
+  },
+  {
+    "id": "tt0095327",
+    "title": "Hotaru no haka",
+    "year": 1989,
+    "rating": 8.5,
+    "votes": 373109,
+    "genres": [
+      "Animation",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT1H28M"
+  },
+  {
+    "id": "tt0110357",
+    "title": "The Lion King",
+    "year": 1994,
+    "rating": 8.5,
+    "votes": 1238476,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "duration": "PT1H28M"
+  },
+  {
+    "id": "tt0056058",
+    "title": "Seppuku",
+    "year": 1964,
+    "rating": 8.6,
+    "votes": 88177,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H13M"
+  },
+  {
+    "id": "tt0407887",
+    "title": "The Departed",
+    "year": 2006,
+    "rating": 8.5,
+    "votes": 1530820,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H31M"
+  },
+  {
+    "id": "tt2582802",
+    "title": "Whiplash",
+    "year": 2014,
+    "rating": 8.5,
+    "votes": 1123398,
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "duration": "PT1H46M"
+  },
+  {
+    "id": "tt0482571",
+    "title": "The Prestige",
+    "year": 2006,
+    "rating": 8.5,
+    "votes": 1560651,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0120586",
+    "title": "American History X",
+    "year": 1998,
+    "rating": 8.5,
+    "votes": 1258446,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT1H59M"
+  },
+  {
+    "id": "tt0110413",
+    "title": "Léon",
+    "year": 1994,
+    "rating": 8.5,
+    "votes": 1334891,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT1H50M"
+  },
+  {
+    "id": "tt9362722",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "rating": 8.5,
+    "votes": 498171,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT2H20M"
+  },
+  {
+    "id": "tt0095765",
+    "title": "Nuovo Cinema Paradiso",
+    "year": 1990,
+    "rating": 8.5,
+    "votes": 313088,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT2H54M"
+  },
+  {
+    "id": "tt0034583",
+    "title": "Casablanca",
+    "year": 1943,
+    "rating": 8.5,
+    "votes": 648347,
+    "genres": [
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "duration": "PT1H42M"
+  },
+  {
+    "id": "tt1675434",
+    "title": "Intouchables",
+    "year": 2011,
+    "rating": 8.5,
+    "votes": 1008909,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT1H52M"
+  },
+  {
+    "id": "tt0114814",
+    "title": "The Usual Suspects",
+    "year": 1995,
+    "rating": 8.5,
+    "votes": 1222012,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT1H46M"
+  },
+  {
+    "id": "tt0078748",
+    "title": "Alien",
+    "year": 1979,
+    "rating": 8.5,
+    "votes": 1048596,
+    "genres": [
+      "Horror",
+      "Sci-Fi"
+    ],
+    "duration": "PT1H57M"
+  },
+  {
+    "id": "tt0027977",
+    "title": "Modern Times",
+    "year": 1936,
+    "rating": 8.5,
+    "votes": 282526,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT1H27M"
+  },
+  {
+    "id": "tt0047396",
+    "title": "Rear Window",
+    "year": 1954,
+    "rating": 8.5,
+    "votes": 562755,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT1H52M"
+  },
+  {
+    "id": "tt1853728",
+    "title": "Django Unchained",
+    "year": 2012,
+    "rating": 8.5,
+    "votes": 1848733,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "duration": "PT2H45M"
+  },
+  {
+    "id": "tt0064116",
+    "title": "C&apos;era una volta il West",
+    "year": 1969,
+    "rating": 8.5,
+    "votes": 380181,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "duration": "PT2H46M"
+  },
+  {
+    "id": "tt0021749",
+    "title": "City Lights",
+    "year": 1931,
+    "rating": 8.5,
+    "votes": 214385,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT1H27M"
+  },
+  {
+    "id": "tt0078788",
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "rating": 8.4,
+    "votes": 761115,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "War"
+    ],
+    "duration": "PT2H27M"
+  },
+  {
+    "id": "tt0910970",
+    "title": "WALL·E",
+    "year": 2008,
+    "rating": 8.4,
+    "votes": 1298250,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "duration": "PT1H38M"
+  },
+  {
+    "id": "tt0209144",
+    "title": "Memento",
+    "year": 2001,
+    "rating": 8.4,
+    "votes": 1415163,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT1H53M"
+  },
+  {
+    "id": "tt15239678",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "rating": 8.4,
+    "votes": 700294,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "duration": "PT2H46M"
+  },
+  {
+    "id": "tt0082971",
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "rating": 8.4,
+    "votes": 1098619,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT1H55M"
+  },
+  {
+    "id": "tt4154756",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "rating": 8.4,
+    "votes": 1340120,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H29M"
+  },
+  {
+    "id": "tt0405094",
+    "title": "Das Leben der Anderen",
+    "year": 2007,
+    "rating": 8.4,
+    "votes": 439050,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT2H17M"
+  },
+  {
+    "id": "tt4633694",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "rating": 8.4,
+    "votes": 766923,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT1H57M"
+  },
+  {
+    "id": "tt0043014",
+    "title": "Sunset Blvd.",
+    "year": 1950,
+    "rating": 8.4,
+    "votes": 258009,
+    "genres": [
+      "Drama",
+      "Film-Noir"
+    ],
+    "duration": "PT1H50M"
+  },
+  {
+    "id": "tt0051201",
+    "title": "Witness for the Prosecution",
+    "year": 1958,
+    "rating": 8.4,
+    "votes": 159148,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT1H56M"
+  },
+  {
+    "id": "tt0050825",
+    "title": "Paths of Glory",
+    "year": 1957,
+    "rating": 8.4,
+    "votes": 235697,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "duration": "PT1H28M"
+  },
+  {
+    "id": "tt0081505",
+    "title": "The Shining",
+    "year": 1980,
+    "rating": 8.4,
+    "votes": 1205213,
+    "genres": [
+      "Drama",
+      "Horror"
+    ],
+    "duration": "PT2H26M"
+  },
+  {
+    "id": "tt0032553",
+    "title": "The Great Dictator",
+    "year": 1941,
+    "rating": 8.4,
+    "votes": 256887,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H5M"
+  },
+  {
+    "id": "tt0361748",
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "rating": 8.4,
+    "votes": 1745889,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H33M"
+  },
+  {
+    "id": "tt23849204",
+    "title": "12th Fail",
+    "year": 2023,
+    "rating": 8.7,
+    "votes": 164790,
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "duration": "PT2H27M"
+  },
+  {
+    "id": "tt0090605",
+    "title": "Aliens",
+    "year": 1986,
+    "rating": 8.4,
+    "votes": 831174,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "duration": "PT2H17M"
+  },
+  {
+    "id": "tt0057565",
+    "title": "Tengoku to jigoku",
+    "year": 1963,
+    "rating": 8.4,
+    "votes": 69362,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H23M"
+  },
+  {
+    "id": "tt1345836",
+    "title": "The Dark Knight Rises",
+    "year": 2012,
+    "rating": 8.4,
+    "votes": 1963308,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H44M"
+  },
+  {
+    "id": "tt2380307",
+    "title": "Coco",
+    "year": 2017,
+    "rating": 8.4,
+    "votes": 686576,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "duration": "PT1H45M"
+  },
+  {
+    "id": "tt4154796",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "rating": 8.4,
+    "votes": 1411747,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT3H1M"
+  },
+  {
+    "id": "tt0119217",
+    "title": "Good Will Hunting",
+    "year": 1998,
+    "rating": 8.3,
+    "votes": 1184680,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT2H6M"
+  },
+  {
+    "id": "tt0086879",
+    "title": "Amadeus",
+    "year": 1984,
+    "rating": 8.4,
+    "votes": 462230,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Music"
+    ],
+    "duration": "PT2H40M"
+  },
+  {
+    "id": "tt0114709",
+    "title": "Toy Story",
+    "year": 1995,
+    "rating": 8.3,
+    "votes": 1153591,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H21M"
+  },
+  {
+    "id": "tt5311514",
+    "title": "Kimi no na wa.",
+    "year": 2017,
+    "rating": 8.4,
+    "votes": 379094,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "duration": "PT1H46M"
+  },
+  {
+    "id": "tt0364569",
+    "title": "Oldeuboi",
+    "year": 2003,
+    "rating": 8.3,
+    "votes": 703586,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H"
+  },
+  {
+    "id": "tt0082096",
+    "title": "Das Boot",
+    "year": 1982,
+    "rating": 8.4,
+    "votes": 284926,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H29M"
+  },
+  {
+    "id": "tt0057012",
+    "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "year": 1964,
+    "rating": 8.3,
+    "votes": 546900,
+    "genres": [
+      "Comedy",
+      "War"
+    ],
+    "duration": "PT1H35M"
+  },
+  {
+    "id": "tt0112573",
+    "title": "Braveheart",
+    "year": 1995,
+    "rating": 8.3,
+    "votes": 1149018,
+    "genres": [
+      "Biography",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H58M"
+  },
+  {
+    "id": "tt0119698",
+    "title": "Mononoke-hime",
+    "year": 1997,
+    "rating": 8.3,
+    "votes": 475072,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy"
+    ],
+    "duration": "PT2H13M"
+  },
+  {
+    "id": "tt0169547",
+    "title": "American Beauty",
+    "year": 1999,
+    "rating": 8.3,
+    "votes": 1269066,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H2M"
+  },
+  {
+    "id": "tt1187043",
+    "title": "3 Idiots",
+    "year": 2009,
+    "rating": 8.4,
+    "votes": 473851,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT2H50M"
+  },
+  {
+    "id": "tt8267604",
+    "title": "Capharnaüm",
+    "year": 2018,
+    "rating": 8.4,
+    "votes": 121473,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H6M"
+  },
+  {
+    "id": "tt7286456",
+    "title": "Joker",
+    "year": 2019,
+    "rating": 8.3,
+    "votes": 1660613,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H2M"
+  },
+  {
+    "id": "tt0045152",
+    "title": "Singin&apos; in the Rain",
+    "year": 1952,
+    "rating": 8.3,
+    "votes": 279076,
+    "genres": [
+      "Comedy",
+      "Musical",
+      "Romance"
+    ],
+    "duration": "PT1H43M"
+  },
+  {
+    "id": "tt0087843",
+    "title": "C&apos;era una volta in America",
+    "year": 1984,
+    "rating": 8.3,
+    "votes": 403936,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT3H49M"
+  },
+  {
+    "id": "tt0091251",
+    "title": "Idi i smotri",
+    "year": 1985,
+    "rating": 8.3,
+    "votes": 119164,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "duration": "PT2H22M"
+  },
+  {
+    "id": "tt0180093",
+    "title": "Requiem for a Dream",
+    "year": 2000,
+    "rating": 8.3,
+    "votes": 960818,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT1H42M"
+  },
+  {
+    "id": "tt0086190",
+    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "year": 1983,
+    "rating": 8.3,
+    "votes": 1192135,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "duration": "PT2H11M"
+  },
+  {
+    "id": "tt0435761",
+    "title": "Toy Story 3",
+    "year": 2010,
+    "rating": 8.3,
+    "votes": 954970,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H43M"
+  },
+  {
+    "id": "tt2106476",
+    "title": "Jagten",
+    "year": 2012,
+    "rating": 8.3,
+    "votes": 401434,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT1H55M"
+  },
+  {
+    "id": "tt0044741",
+    "title": "Ikiru",
+    "year": 1956,
+    "rating": 8.3,
+    "votes": 100476,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H23M"
+  },
+  {
+    "id": "tt0338013",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "rating": 8.3,
+    "votes": 1164579,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "duration": "PT1H48M"
+  },
+  {
+    "id": "tt1255953",
+    "title": "Incendies",
+    "year": 2011,
+    "rating": 8.3,
+    "votes": 242542,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "War"
+    ],
+    "duration": "PT2H11M"
+  },
+  {
+    "id": "tt0053604",
+    "title": "The Apartment",
+    "year": 1960,
+    "rating": 8.3,
+    "votes": 215429,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT2H5M"
+  },
+  {
+    "id": "tt0056172",
+    "title": "Lawrence of Arabia",
+    "year": 1962,
+    "rating": 8.3,
+    "votes": 336991,
+    "genres": [
+      "Adventure",
+      "Biography",
+      "Drama"
+    ],
+    "duration": "PT3H47M"
+  },
+  {
+    "id": "tt0062622",
+    "title": "2001: A Space Odyssey",
+    "year": 1968,
+    "rating": 8.3,
+    "votes": 771875,
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H29M"
+  },
+  {
+    "id": "tt0105236",
+    "title": "Reservoir Dogs",
+    "year": 1992,
+    "rating": 8.3,
+    "votes": 1156257,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "duration": "PT1H39M"
+  },
+  {
+    "id": "tt0086250",
+    "title": "Scarface",
+    "year": 1983,
+    "rating": 8.3,
+    "votes": 997388,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H50M"
+  },
+  {
+    "id": "tt0113277",
+    "title": "Heat",
+    "year": 1995,
+    "rating": 8.3,
+    "votes": 785551,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H50M"
+  },
+  {
+    "id": "tt0036775",
+    "title": "Double Indemnity",
+    "year": 1944,
+    "rating": 8.3,
+    "votes": 179002,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Film-Noir"
+    ],
+    "duration": "PT1H47M"
+  },
+  {
+    "id": "tt1049413",
+    "title": "Up",
+    "year": 2009,
+    "rating": 8.3,
+    "votes": 1214848,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H36M"
+  },
+  {
+    "id": "tt0053125",
+    "title": "North by Northwest",
+    "year": 1959,
+    "rating": 8.3,
+    "votes": 366512,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H16M"
+  },
+  {
+    "id": "tt0093058",
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "rating": 8.2,
+    "votes": 840508,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "duration": "PT1H56M"
+  },
+  {
+    "id": "tt0022100",
+    "title": "M - Eine Stadt sucht einen Mörder",
+    "year": 1931,
+    "rating": 8.3,
+    "votes": 180963,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT1H39M"
+  },
+  {
+    "id": "tt0986264",
+    "title": "Taare Zameen Par",
+    "year": 2007,
+    "rating": 8.3,
+    "votes": 228382,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "duration": "PT2H42M"
+  },
+  {
+    "id": "tt0033467",
+    "title": "Citizen Kane",
+    "year": 1941,
+    "rating": 8.2,
+    "votes": 489532,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT1H59M"
+  },
+  {
+    "id": "tt0211915",
+    "title": "Le fabuleux destin d&apos;Amélie Poulain",
+    "year": 2002,
+    "rating": 8.3,
+    "votes": 831704,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "duration": "PT2H2M"
+  },
+  {
+    "id": "tt0052357",
+    "title": "Vertigo",
+    "year": 1958,
+    "rating": 8.2,
+    "votes": 454641,
+    "genres": [
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "duration": "PT2H8M"
+  },
+  {
+    "id": "tt1832382",
+    "title": "Jodaeiye Nader az Simin",
+    "year": 2011,
+    "rating": 8.3,
+    "votes": 275052,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H3M"
+  },
+  {
+    "id": "tt0095016",
+    "title": "Die Hard",
+    "year": 1988,
+    "rating": 8.2,
+    "votes": 1015780,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "duration": "PT2H12M"
+  },
+  {
+    "id": "tt0056592",
+    "title": "To Kill a Mockingbird",
+    "year": 1963,
+    "rating": 8.3,
+    "votes": 348649,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H9M"
+  },
+  {
+    "id": "tt0070735",
+    "title": "The Sting",
+    "year": 1973,
+    "rating": 8.2,
+    "votes": 296961,
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H9M"
+  },
+  {
+    "id": "tt0097576",
+    "title": "Indiana Jones and the Last Crusade",
+    "year": 1989,
+    "rating": 8.2,
+    "votes": 854426,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "duration": "PT2H7M"
+  },
+  {
+    "id": "tt0066921",
+    "title": "A Clockwork Orange",
+    "year": 1972,
+    "rating": 8.2,
+    "votes": 927455,
+    "genres": [
+      "Crime",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H16M"
+  },
+  {
+    "id": "tt0017136",
+    "title": "Metropolis",
+    "year": 1927,
+    "rating": 8.2,
+    "votes": 198808,
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H33M"
+  },
+  {
+    "id": "tt0208092",
+    "title": "Snatch",
+    "year": 2001,
+    "rating": 8.2,
+    "votes": 965097,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "duration": "PT1H42M"
+  },
+  {
+    "id": "tt8579674",
+    "title": "1917",
+    "year": 2020,
+    "rating": 8.2,
+    "votes": 754578,
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT1H59M"
+  },
+  {
+    "id": "tt0119488",
+    "title": "L.A. Confidential",
+    "year": 1997,
+    "rating": 8.2,
+    "votes": 652640,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H18M"
+  },
+  {
+    "id": "tt0363163",
+    "title": "Der Untergang",
+    "year": 2005,
+    "rating": 8.2,
+    "votes": 396221,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT2H36M"
+  },
+  {
+    "id": "tt5074352",
+    "title": "Dangal",
+    "year": 2016,
+    "rating": 8.3,
+    "votes": 237164,
+    "genres": [
+      "Action",
+      "Biography",
+      "Drama"
+    ],
+    "duration": "PT2H41M"
+  },
+  {
+    "id": "tt0040522",
+    "title": "Ladri di biciclette",
+    "year": 1949,
+    "rating": 8.2,
+    "votes": 190462,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT1H29M"
+  },
+  {
+    "id": "tt15398776",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "rating": 8.2,
+    "votes": 979639,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT3H"
+  },
+  {
+    "id": "tt0993846",
+    "title": "The Wolf of Wall Street",
+    "year": 2013,
+    "rating": 8.2,
+    "votes": 1745305,
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Crime"
+    ],
+    "duration": "PT3H"
+  },
+  {
+    "id": "tt0120382",
+    "title": "The Truman Show",
+    "year": 1998,
+    "rating": 8.2,
+    "votes": 1337808,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT1H43M"
+  },
+  {
+    "id": "tt6966692",
+    "title": "Green Book",
+    "year": 2018,
+    "rating": 8.2,
+    "votes": 666082,
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0372784",
+    "title": "Batman Begins",
+    "year": 2005,
+    "rating": 8.2,
+    "votes": 1687396,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H20M"
+  },
+  {
+    "id": "tt8503618",
+    "title": "Hamilton",
+    "year": 2020,
+    "rating": 8.3,
+    "votes": 135682,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT2H40M"
+  },
+  {
+    "id": "tt1130884",
+    "title": "Shutter Island",
+    "year": 2010,
+    "rating": 8.2,
+    "votes": 1606215,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT2H18M"
+  },
+  {
+    "id": "tt0055031",
+    "title": "Judgment at Nuremberg",
+    "year": 1961,
+    "rating": 8.3,
+    "votes": 94902,
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "duration": "PT2H59M"
+  },
+  {
+    "id": "tt0075314",
+    "title": "Taxi Driver",
+    "year": 1976,
+    "rating": 8.2,
+    "votes": 1008287,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT1H54M"
+  },
+  {
+    "id": "tt0059578",
+    "title": "Per qualche dollaro in più",
+    "year": 1967,
+    "rating": 8.2,
+    "votes": 295959,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "duration": "PT2H12M"
+  },
+  {
+    "id": "tt0053291",
+    "title": "Some Like It Hot",
+    "year": 1959,
+    "rating": 8.2,
+    "votes": 301565,
+    "genres": [
+      "Comedy",
+      "Music",
+      "Romance"
+    ],
+    "duration": "PT2H1M"
+  },
+  {
+    "id": "tt0107290",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "rating": 8.2,
+    "votes": 1156734,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H7M"
+  },
+  {
+    "id": "tt0469494",
+    "title": "There Will Be Blood",
+    "year": 2008,
+    "rating": 8.2,
+    "votes": 695350,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H38M"
+  },
+  {
+    "id": "tt0012349",
+    "title": "The Kid",
+    "year": 1921,
+    "rating": 8.2,
+    "votes": 144142,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "duration": "PT1H8M"
+  },
+  {
+    "id": "tt10272386",
+    "title": "The Father",
+    "year": 2021,
+    "rating": 8.2,
+    "votes": 235521,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT1H37M"
+  },
+  {
+    "id": "tt0042192",
+    "title": "All About Eve",
+    "year": 1950,
+    "rating": 8.2,
+    "votes": 147689,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H18M"
+  },
+  {
+    "id": "tt0167404",
+    "title": "The Sixth Sense",
+    "year": 1999,
+    "rating": 8.2,
+    "votes": 1127474,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT1H47M"
+  },
+  {
+    "id": "tt0089881",
+    "title": "Ran",
+    "year": 1985,
+    "rating": 8.2,
+    "votes": 149246,
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H40M"
+  },
+  {
+    "id": "tt0112641",
+    "title": "Casino",
+    "year": 1995,
+    "rating": 8.2,
+    "votes": 609433,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H58M"
+  },
+  {
+    "id": "tt0477348",
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "rating": 8.2,
+    "votes": 1164788,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H2M"
+  },
+  {
+    "id": "tt0084787",
+    "title": "The Thing",
+    "year": 1982,
+    "rating": 8.2,
+    "votes": 516663,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "duration": "PT1H49M"
+  },
+  {
+    "id": "tt1745960",
+    "title": "Top Gun: Maverick",
+    "year": 2022,
+    "rating": 8.2,
+    "votes": 831516,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt1392214",
+    "title": "Prisoners",
+    "year": 2013,
+    "rating": 8.2,
+    "votes": 909676,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H33M"
+  },
+  {
+    "id": "tt0457430",
+    "title": "El laberinto del fauno",
+    "year": 2007,
+    "rating": 8.2,
+    "votes": 739746,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "War"
+    ],
+    "duration": "PT1H58M"
+  },
+  {
+    "id": "tt0105695",
+    "title": "Unforgiven",
+    "year": 1992,
+    "rating": 8.2,
+    "votes": 463356,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0266697",
+    "title": "Kill Bill: Vol. 1",
+    "year": 2003,
+    "rating": 8.2,
+    "votes": 1284292,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "duration": "PT1H51M"
+  },
+  {
+    "id": "tt0252488",
+    "title": "Hababam Sinifi: Sinifta Kaldi",
+    "year": 0,
+    "rating": 8.5,
+    "votes": 29266,
+    "genres": [
+      "Comedy"
+    ],
+    "duration": "PT1H35M"
+  },
+  {
+    "id": "tt0268978",
+    "title": "A Beautiful Mind",
+    "year": 2002,
+    "rating": 8.2,
+    "votes": 1042151,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H15M"
+  },
+  {
+    "id": "tt0040897",
+    "title": "The Treasure of the Sierra Madre",
+    "year": 1948,
+    "rating": 8.2,
+    "votes": 140032,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Western"
+    ],
+    "duration": "PT2H6M"
+  },
+  {
+    "id": "tt0347149",
+    "title": "Hauru no ugoku shiro",
+    "year": 2005,
+    "rating": 8.2,
+    "votes": 501456,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "duration": "PT1H59M"
+  },
+  {
+    "id": "tt0266543",
+    "title": "Finding Nemo",
+    "year": 2003,
+    "rating": 8.2,
+    "votes": 1188851,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H40M"
+  },
+  {
+    "id": "tt0055630",
+    "title": "Yôjinbô",
+    "year": 1961,
+    "rating": 8.2,
+    "votes": 141339,
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT1H50M"
+  },
+  {
+    "id": "tt0057115",
+    "title": "The Great Escape",
+    "year": 1963,
+    "rating": 8.2,
+    "votes": 274491,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H52M"
+  },
+  {
+    "id": "tt4729430",
+    "title": "Klaus",
+    "year": 2019,
+    "rating": 8.2,
+    "votes": 228643,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H36M"
+  },
+  {
+    "id": "tt0346336",
+    "title": "La meglio gioventù",
+    "year": 2003,
+    "rating": 8.4,
+    "votes": 27184,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT6H14M"
+  },
+  {
+    "id": "tt0071853",
+    "title": "Monty Python and the Holy Grail",
+    "year": 1975,
+    "rating": 8.2,
+    "votes": 597885,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "duration": "PT1H31M"
+  },
+  {
+    "id": "tt0080678",
+    "title": "The Elephant Man",
+    "year": 1980,
+    "rating": 8.2,
+    "votes": 278851,
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "duration": "PT2H4M"
+  },
+  {
+    "id": "tt0046912",
+    "title": "Dial M for Murder",
+    "year": 1954,
+    "rating": 8.2,
+    "votes": 202354,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT1H45M"
+  },
+  {
+    "id": "tt0031381",
+    "title": "Gone with the Wind",
+    "year": 1940,
+    "rating": 8.2,
+    "votes": 352938,
+    "genres": [
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "duration": "PT3H58M"
+  },
+  {
+    "id": "tt1305806",
+    "title": "El secreto de sus ojos",
+    "year": 2010,
+    "rating": 8.2,
+    "votes": 238812,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Romance"
+    ],
+    "duration": "PT2H9M"
+  },
+  {
+    "id": "tt0071315",
+    "title": "Chinatown",
+    "year": 1974,
+    "rating": 8.1,
+    "votes": 372866,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0120735",
+    "title": "Lock, Stock and Two Smoking Barrels",
+    "year": 1998,
+    "rating": 8.1,
+    "votes": 644726,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "duration": "PT1H47M"
+  },
+  {
+    "id": "tt32820897",
+    "title": "Gekijô-ban Kimetsu no Yaiba Mugen Jô-hen",
+    "year": 2025,
+    "rating": 8.5,
+    "votes": 55617,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT2H35M"
+  },
+  {
+    "id": "tt0434409",
+    "title": "V for Vendetta",
+    "year": 2006,
+    "rating": 8.1,
+    "votes": 1234841,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H12M"
+  },
+  {
+    "id": "tt2096673",
+    "title": "Inside Out",
+    "year": 2015,
+    "rating": 8.1,
+    "votes": 895939,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H35M"
+  },
+  {
+    "id": "tt0042876",
+    "title": "Rashômon",
+    "year": 1951,
+    "rating": 8.1,
+    "votes": 194073,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT1H28M"
+  },
+  {
+    "id": "tt0264464",
+    "title": "Catch Me If You Can",
+    "year": 2002,
+    "rating": 8.1,
+    "votes": 1205816,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H21M"
+  },
+  {
+    "id": "tt5027774",
+    "title": "Three Billboards Outside Ebbing, Missouri",
+    "year": 2017,
+    "rating": 8.1,
+    "votes": 597185,
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT1H55M"
+  },
+  {
+    "id": "tt0117951",
+    "title": "Trainspotting",
+    "year": 1996,
+    "rating": 8.1,
+    "votes": 761921,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT1H33M"
+  },
+  {
+    "id": "tt0050212",
+    "title": "The Bridge on the River Kwai",
+    "year": 1957,
+    "rating": 8.1,
+    "votes": 246495,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H41M"
+  },
+  {
+    "id": "tt1201607",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "rating": 8.1,
+    "votes": 1026478,
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0116282",
+    "title": "Fargo",
+    "year": 1996,
+    "rating": 8.1,
+    "votes": 773420,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT1H38M"
+  },
+  {
+    "id": "tt0081398",
+    "title": "Raging Bull",
+    "year": 1980,
+    "rating": 8.1,
+    "votes": 404622,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Sport"
+    ],
+    "duration": "PT2H9M"
+  },
+  {
+    "id": "tt0097165",
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "rating": 8.1,
+    "votes": 628328,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT2H8M"
+  },
+  {
+    "id": "tt1291584",
+    "title": "Warrior",
+    "year": 2011,
+    "rating": 8.1,
+    "votes": 523576,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sport"
+    ],
+    "duration": "PT2H20M"
+  },
+  {
+    "id": "tt29623480",
+    "title": "The Wild Robot",
+    "year": 2024,
+    "rating": 8.2,
+    "votes": 208051,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "duration": "PT1H42M"
+  },
+  {
+    "id": "tt0072684",
+    "title": "Barry Lyndon",
+    "year": 1975,
+    "rating": 8.1,
+    "votes": 200463,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "duration": "PT3H5M"
+  },
+  {
+    "id": "tt0052618",
+    "title": "Ben-Hur",
+    "year": 1959,
+    "rating": 8.1,
+    "votes": 268378,
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "duration": "PT3H32M"
+  },
+  {
+    "id": "tt0405159",
+    "title": "Million Dollar Baby",
+    "year": 2005,
+    "rating": 8.1,
+    "votes": 758620,
+    "genres": [
+      "Drama",
+      "Sport"
+    ],
+    "duration": "PT2H12M"
+  },
+  {
+    "id": "tt1392190",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "rating": 8.1,
+    "votes": 1192084,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H"
+  },
+  {
+    "id": "tt1205489",
+    "title": "Gran Torino",
+    "year": 2009,
+    "rating": 8.1,
+    "votes": 853523,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT1H56M"
+  },
+  {
+    "id": "tt0096283",
+    "title": "Tonari no Totoro",
+    "year": 1990,
+    "rating": 8.1,
+    "votes": 422371,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H26M"
+  },
+  {
+    "id": "tt0118849",
+    "title": "Bacheha-ye aseman",
+    "year": 1999,
+    "rating": 8.2,
+    "votes": 88559,
+    "genres": [
+      "Drama",
+      "Family",
+      "Sport"
+    ],
+    "duration": "PT1H29M"
+  },
+  {
+    "id": "tt2119532",
+    "title": "Hacksaw Ridge",
+    "year": 2016,
+    "rating": 8.1,
+    "votes": 664019,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT2H19M"
+  },
+  {
+    "id": "tt2278388",
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "rating": 8.1,
+    "votes": 951066,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT1H39M"
+  },
+  {
+    "id": "tt2024544",
+    "title": "12 Years a Slave",
+    "year": 2013,
+    "rating": 8.1,
+    "votes": 777774,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT2H14M"
+  },
+  {
+    "id": "tt0112471",
+    "title": "Before Sunrise",
+    "year": 1995,
+    "rating": 8.1,
+    "votes": 370390,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT1H41M"
+  },
+  {
+    "id": "tt0083658",
+    "title": "Blade Runner",
+    "year": 1982,
+    "rating": 8.1,
+    "votes": 871368,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "duration": "PT1H57M"
+  },
+  {
+    "id": "tt0382932",
+    "title": "Ratatouille",
+    "year": 2007,
+    "rating": 8.1,
+    "votes": 921167,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H51M"
+  },
+  {
+    "id": "tt0353969",
+    "title": "Salinui chueok",
+    "year": 2003,
+    "rating": 8.1,
+    "votes": 257458,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H12M"
+  },
+  {
+    "id": "tt10872600",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "rating": 8.2,
+    "votes": 992534,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "duration": "PT2H28M"
+  },
+  {
+    "id": "tt0892769",
+    "title": "How to Train Your Dragon",
+    "year": 2010,
+    "rating": 8.1,
+    "votes": 876523,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT1H38M"
+  },
+  {
+    "id": "tt2267998",
+    "title": "Gone Girl",
+    "year": 2014,
+    "rating": 8.1,
+    "votes": 1150700,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT2H29M"
+  },
+  {
+    "id": "tt0198781",
+    "title": "Monsters, Inc.",
+    "year": 2001,
+    "rating": 8.1,
+    "votes": 1056582,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H32M"
+  },
+  {
+    "id": "tt0073195",
+    "title": "Jaws",
+    "year": 1975,
+    "rating": 8.1,
+    "votes": 725514,
+    "genres": [
+      "Adventure",
+      "Horror",
+      "Thriller"
+    ],
+    "duration": "PT2H4M"
+  },
+  {
+    "id": "tt0107207",
+    "title": "In the Name of the Father",
+    "year": 1994,
+    "rating": 8.1,
+    "votes": 200592,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H13M"
+  },
+  {
+    "id": "tt1950186",
+    "title": "Ford v Ferrari",
+    "year": 2019,
+    "rating": 8.1,
+    "votes": 553245,
+    "genres": [
+      "Action",
+      "Biography",
+      "Drama"
+    ],
+    "duration": "PT2H32M"
+  },
+  {
+    "id": "tt0015864",
+    "title": "The Gold Rush",
+    "year": 1925,
+    "rating": 8.1,
+    "votes": 126866,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT1H35M"
+  },
+  {
+    "id": "tt3011894",
+    "title": "Relatos salvajes",
+    "year": 2014,
+    "rating": 8.1,
+    "votes": 234853,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H2M"
+  },
+  {
+    "id": "tt0015324",
+    "title": "Sherlock Jr.",
+    "year": 1924,
+    "rating": 8.1,
+    "votes": 64463,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance"
+    ],
+    "duration": "PT45M"
+  },
+  {
+    "id": "tt0978762",
+    "title": "Mary and Max.",
+    "year": 2009,
+    "rating": 8.1,
+    "votes": 199940,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT1H32M"
+  },
+  {
+    "id": "tt0077416",
+    "title": "The Deer Hunter",
+    "year": 1979,
+    "rating": 8.1,
+    "votes": 382872,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "duration": "PT3H3M"
+  },
+  {
+    "id": "tt0046268",
+    "title": "Le salaire de la peur",
+    "year": 1955,
+    "rating": 8.1,
+    "votes": 72579,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT2H36M"
+  },
+  {
+    "id": "tt0017925",
+    "title": "The General",
+    "year": 1927,
+    "rating": 8.1,
+    "votes": 105023,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "duration": "PT1H18M"
+  },
+  {
+    "id": "tt3315342",
+    "title": "Logan",
+    "year": 2017,
+    "rating": 8.1,
+    "votes": 912236,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "duration": "PT2H17M"
+  },
+  {
+    "id": "tt0031679",
+    "title": "Mr. Smith Goes to Washington",
+    "year": 1939,
+    "rating": 8.1,
+    "votes": 128380,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT2H9M"
+  },
+  {
+    "id": "tt0075148",
+    "title": "Rocky",
+    "year": 1976,
+    "rating": 8.1,
+    "votes": 678121,
+    "genres": [
+      "Drama",
+      "Sport"
+    ],
+    "duration": "PT2H"
+  },
+  {
+    "id": "tt0047296",
+    "title": "On the Waterfront",
+    "year": 1954,
+    "rating": 8.1,
+    "votes": 176020,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT1H48M"
+  },
+  {
+    "id": "tt0046438",
+    "title": "Tôkyô monogatari",
+    "year": 1972,
+    "rating": 8.1,
+    "votes": 76464,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H17M"
+  },
+  {
+    "id": "tt0050986",
+    "title": "Smultronstället",
+    "year": 1959,
+    "rating": 8.1,
+    "votes": 123181,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT1H32M"
+  },
+  {
+    "id": "tt0325980",
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "rating": 8.1,
+    "votes": 1301455,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "duration": "PT2H23M"
+  },
+  {
+    "id": "tt1895587",
+    "title": "Spotlight",
+    "year": 2015,
+    "rating": 8.1,
+    "votes": 529236,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H9M"
+  },
+  {
+    "id": "tt0041959",
+    "title": "The Third Man",
+    "year": 1950,
+    "rating": 8.1,
+    "votes": 193278,
+    "genres": [
+      "Drama",
+      "Film-Noir",
+      "Mystery"
+    ],
+    "duration": "PT1H44M"
+  },
+  {
+    "id": "tt26548265",
+    "title": "Maharaja",
+    "year": 2024,
+    "rating": 8.3,
+    "votes": 77953,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H21M"
+  },
+  {
+    "id": "tt0113247",
+    "title": "La haine",
+    "year": 1996,
+    "rating": 8.1,
+    "votes": 220661,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT1H38M"
+  },
+  {
+    "id": "tt15097216",
+    "title": "Jai Bhim",
+    "year": 2021,
+    "rating": 8.6,
+    "votes": 232123,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "duration": "PT2H44M"
+  },
+  {
+    "id": "tt0088247",
+    "title": "The Terminator",
+    "year": 1984,
+    "rating": 8.1,
+    "votes": 988831,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "duration": "PT1H47M"
+  },
+  {
+    "id": "tt0118715",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "rating": 8.1,
+    "votes": 907318,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "duration": "PT1H57M"
+  },
+  {
+    "id": "tt0059742",
+    "title": "The Sound of Music",
+    "year": 1965,
+    "rating": 8.1,
+    "votes": 286337,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Family"
+    ],
+    "duration": "PT2H54M"
+  },
+  {
+    "id": "tt5323662",
+    "title": "Koe no katachi",
+    "year": 2016,
+    "rating": 8.2,
+    "votes": 133400,
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "duration": "PT2H10M"
+  },
+  {
+    "id": "tt0050976",
+    "title": "Det sjunde inseglet",
+    "year": 1958,
+    "rating": 8.1,
+    "votes": 213584,
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "duration": "PT1H36M"
+  },
+  {
+    "id": "tt0036868",
+    "title": "The Best Years of Our Lives",
+    "year": 1947,
+    "rating": 8.1,
+    "votes": 76575,
+    "genres": [
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "duration": "PT2H50M"
+  },
+  {
+    "id": "tt3170832",
+    "title": "Room",
+    "year": 2016,
+    "rating": 8.1,
+    "votes": 475807,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "duration": "PT1H58M"
+  },
+  {
+    "id": "tt30472557",
+    "title": "Gekijô-ban Chensô Man Reze-hen",
+    "year": 2025,
+    "rating": 8.4,
+    "votes": 35029,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT1H40M"
+  },
+  {
+    "id": "tt0395169",
+    "title": "Hotel Rwanda",
+    "year": 2005,
+    "rating": 8.1,
+    "votes": 389066,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT2H1M"
+  },
+  {
+    "id": "tt0381681",
+    "title": "Before Sunset",
+    "year": 2004,
+    "rating": 8.1,
+    "votes": 310159,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "duration": "PT1H20M"
+  },
+  {
+    "id": "tt0091763",
+    "title": "Platoon",
+    "year": 1986,
+    "rating": 8.1,
+    "votes": 466187,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H"
+  },
+  {
+    "id": "tt0317705",
+    "title": "The Incredibles",
+    "year": 2004,
+    "rating": 8.0,
+    "votes": 883754,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT1H55M"
+  },
+  {
+    "id": "tt0070047",
+    "title": "The Exorcist",
+    "year": 1973,
+    "rating": 8.1,
+    "votes": 491845,
+    "genres": [
+      "Horror"
+    ],
+    "duration": "PT2H2M"
+  },
+  {
+    "id": "tt1028532",
+    "title": "Hachi: A Dog&apos;s Tale",
+    "year": 2010,
+    "rating": 8.1,
+    "votes": 337450,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Family"
+    ],
+    "duration": "PT1H33M"
+  },
+  {
+    "id": "tt1979320",
+    "title": "Rush",
+    "year": 2013,
+    "rating": 8.1,
+    "votes": 551026,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Sport"
+    ],
+    "duration": "PT2H3M"
+  },
+  {
+    "id": "tt0032138",
+    "title": "The Wizard of Oz",
+    "year": 1939,
+    "rating": 8.1,
+    "votes": 461917,
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "duration": "PT1H42M"
+  },
+  {
+    "id": "tt0092005",
+    "title": "Stand by Me",
+    "year": 1986,
+    "rating": 8.1,
+    "votes": 478417,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "duration": "PT1H29M"
+  },
+  {
+    "id": "tt0019254",
+    "title": "La passion de Jeanne d&apos;Arc",
+    "year": 1928,
+    "rating": 8.1,
+    "votes": 67188,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "duration": "PT1H54M"
+  },
+  {
+    "id": "tt0129167",
+    "title": "The Iron Giant",
+    "year": 1999,
+    "rating": 8.1,
+    "votes": 254546,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT1H26M"
+  },
+  {
+    "id": "tt0476735",
+    "title": "Babam ve Oglum",
+    "year": 2005,
+    "rating": 8.2,
+    "votes": 99549,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "duration": "PT1H52M"
+  },
+  {
+    "id": "tt0058946",
+    "title": "La battaglia di Algeri",
+    "year": 1967,
+    "rating": 8.1,
+    "votes": 74214,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "duration": "PT2H1M"
+  },
+  {
+    "id": "tt4016934",
+    "title": "Ah-ga-ssi",
+    "year": 2017,
+    "rating": 8.1,
+    "votes": 197141,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "duration": "PT2H25M"
+  },
+  {
+    "id": "tt0074958",
+    "title": "Network",
+    "year": 1976,
+    "rating": 8.1,
+    "votes": 183589,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H1M"
+  },
+  {
+    "id": "tt1954470",
+    "title": "Gangs of Wasseypur",
+    "year": 2012,
+    "rating": 8.2,
+    "votes": 112182,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "duration": "PT5H21M"
+  },
+  {
+    "id": "tt4430212",
+    "title": "Drishyam",
+    "year": 2015,
+    "rating": 8.2,
+    "votes": 106163,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "duration": "PT2H43M"
+  },
+  {
+    "id": "tt11032374",
+    "title": "Gekijô-ban Kimetsu no Yaiba Mugen Ressha-hen",
+    "year": 2021,
+    "rating": 8.2,
+    "votes": 96230,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "duration": "PT1H57M"
+  },
+  {
+    "id": "tt0032551",
+    "title": "The Grapes of Wrath",
+    "year": 1940,
+    "rating": 8.1,
+    "votes": 107328,
+    "genres": [
+      "Drama"
+    ],
+    "duration": "PT2H9M"
+  },
+  {
+    "id": "tt0035446",
+    "title": "To Be or Not to Be",
+    "year": 1942,
+    "rating": 8.1,
+    "votes": 48924,
+    "genres": [
+      "Comedy",
+      "Romance",
+      "War"
+    ],
+    "duration": "PT1H39M"
+  },
+  {
+    "id": "tt8108198",
+    "title": "Andhadhun",
+    "year": 2018,
+    "rating": 8.2,
+    "votes": 113849,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "duration": "PT2H19M"
+  }
+]
